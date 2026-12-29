@@ -20,7 +20,7 @@ class Gmagick {
 	/**
 	 * @param resource $filehandle
 	 */
-	public function writeimagefile($filehandle, ?string $format = null): Gmagick {}
+	public function writeimagefile($filehandle, ?string $format = null): bool {}
 	public static function getversion(): array {}
 	public function annotateimage(GmagickDraw $drawing_wand, float $x, float $y, float $angle, string $text): Gmagick {}
 	public function blurimage(float $radius, float $sigma): Gmagick {}
@@ -105,8 +105,8 @@ class Gmagick {
 	public function getsamplingfactors(): array {}
 	public function getsize(): array {}
 	public function setinterlacescheme(int $interlace_scheme): Gmagick {}
-	public function hasnextimage(): Gmagick {}
-	public function haspreviousimage(): Gmagick {}
+	public function hasnextimage(): bool {}
+	public function haspreviousimage(): bool {}
 	public function implodeimage(float $radius): Gmagick {}
 	public function labelimage(string $label): Gmagick {}
 	public function levelimage(float $blackPoint, float $gamma, float $whitePoint, int $channel = Gmagick::CHANNEL_DEFAULT): Gmagick {}
@@ -195,7 +195,7 @@ class Gmagick {
 	public function convolveimage(array $kernel): bool {}
 	public function extentimage(int $width, int $height, int $x, int $y): bool {}
 	public function getimageboundingbox(float $fuzz): array {}
-	public function getimageattribute(string $key): string {}
+	public function getimageattribute(string $key): string|false {}
 	public function setimageattribute(string $key, string $attribute): bool {}
 	public function getimagechannelextrema(int $channel): array {}
 	public function getimagechannelmean(int $channel): array {}
@@ -242,13 +242,13 @@ class Gmagick {
 	public function getresourcelimit(int $type): int {}
 	public function setresourcelimit(int $type, int $limit): bool {}
 	public function negateimage(bool $gray, int $channel = Gmagick::CHANNEL_DEFAULT): bool {}
-	public function sharpenimage(float $radius, float $sigma): bool {}
+	public function sharpenimage(float $radius, float $sigma): Gmagick {}
 	public function textureimage(Gmagick $texture_wand): Gmagick {}
 	public function flattenimages(): Gmagick {}
 	public function sampleimage(int $cols, int $rows, bool $fit = false, bool $legacy = false): Gmagick {}
 	public function cloneimage(): Gmagick {}
 	public function appendimages(): Gmagick {}
-	public function unsharpmaskimage(float $radius, float $sigma, float $amount, float $threshold): Gmagick {}
+	public function unsharpmaskimage(float $radius, float $sigma, float $amount, float $threshold): bool {}
 	public function setresolution(float $x_resolution, float $y_resolution, float $amount, float $threshold): bool {}
 	public function adaptivethresholdimage(int $width, int $height, int $offset): bool {}
 	public function affinetransformimage(GmagickDraw $drawing_wand): bool {}
