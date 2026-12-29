@@ -83,40 +83,40 @@ void php_gmagick_initialize_constants()
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_THRESHOLD", ThresholdCompositeOp);
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_XOR", XorCompositeOp);
 
-#if defined(DivideCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003001
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_DIVIDE", DivideCompositeOp);
 #endif
-#if defined(HardLightCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_HARDLIGHT", HardLightCompositeOp);
 #endif
-#if defined(ExclusionCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_EXCLUSION", ExclusionCompositeOp);
 #endif
-#if defined(ColorDodgeCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_COLORDODGE", ColorDodgeCompositeOp);
 #endif
-#if defined(ColorBurnCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_COLORBURN", ColorBurnCompositeOp);
 #endif
-#if defined(SoftLightCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_SOFTLIGHT", SoftLightCompositeOp);
 #endif
-#if defined(LinearBurnCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_LINEARBURN", LinearBurnCompositeOp);
 #endif
-#if defined(LinearDodgeCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_LINEARDODGE", LinearDodgeCompositeOp);
 #endif
-#if defined(LinearLightCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_LINEARLIGHT", LinearLightCompositeOp);
 #endif
-#if defined(VividLightCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_VIVIDLIGHT", VividLightCompositeOp);
 #endif
-#if defined(PinLightCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_PINLIGHT", PinLightCompositeOp);
 #endif
-#if defined(HardMixCompositeOp)
+#if GMAGICK_LIB_MASK >= 1003020
 	GMAGICK_REGISTER_CONST_LONG("COMPOSITE_HARDMIX", HardMixCompositeOp);
 #endif
 
@@ -169,19 +169,19 @@ void php_gmagick_initialize_constants()
 	GMAGICK_REGISTER_CONST_LONG("COMPRESSION_RLE", RLECompression);
 	GMAGICK_REGISTER_CONST_LONG("COMPRESSION_ZIP", ZipCompression);
 
-#if defined(Group3Compression)
+#if GMAGICK_LIB_MASK >= 1003013
 	GMAGICK_REGISTER_CONST_LONG("COMPRESSION_GROUP3", Group3Compression);
 #endif
-#if defined(LZMACompression)
+#if GMAGICK_LIB_MASK >= 1003013
 	GMAGICK_REGISTER_CONST_LONG("COMPRESSION_LZMA", LZMACompression);
 #endif
-#if defined(JPEG2000Compression)
+#if GMAGICK_LIB_MASK >= 1003013
 	GMAGICK_REGISTER_CONST_LONG("COMPRESSION_JPEG2000", JPEG2000Compression);
 #endif
-#if defined(JBIG1Compression)
+#if GMAGICK_LIB_MASK >= 1003013
 	GMAGICK_REGISTER_CONST_LONG("COMPRESSION_JBIG1", JBIG1Compression);
 #endif
-#if defined(JBIG2Compression)
+#if GMAGICK_LIB_MASK >= 1003013
 	GMAGICK_REGISTER_CONST_LONG("COMPRESSION_JBIG2", JBIG2Compression);
 #endif
  
@@ -215,9 +215,7 @@ void php_gmagick_initialize_constants()
 	GMAGICK_REGISTER_CONST_LONG("STRETCH_EXTRAEXPANDED", ExtraExpandedStretch);
 	GMAGICK_REGISTER_CONST_LONG("STRETCH_ULTRAEXPANDED", UltraExpandedStretch);
 	GMAGICK_REGISTER_CONST_LONG("STRETCH_ANY", AnyStretch);
-#if defined(ExtraCondensedStretch)
 	GMAGICK_REGISTER_CONST_LONG("STRETCH_EXTRACONDENSED", ExtraCondensedStretch);
-#endif
 
 	GMAGICK_REGISTER_CONST_LONG("ALIGN_UNDEFINED", UndefinedAlign);
 	GMAGICK_REGISTER_CONST_LONG("ALIGN_LEFT", LeftAlign);
@@ -234,13 +232,13 @@ void php_gmagick_initialize_constants()
 	GMAGICK_REGISTER_CONST_LONG("NOISE_LAPLACIAN", LaplacianNoise );
 	GMAGICK_REGISTER_CONST_LONG("NOISE_POISSON", PoissonNoise);
 
-#if defined(RandomNoise)
+#if GMAGICK_LIB_MASK >= 1003015
 	GMAGICK_REGISTER_CONST_LONG("NOISE_RANDOM", RandomNoise);
 #endif
 
 	GMAGICK_REGISTER_CONST_LONG("CHANNEL_UNDEFINED", UndefinedChannel);
 	GMAGICK_REGISTER_CONST_LONG("CHANNEL_RED", RedChannel);
-#if defined(GrayChannel)
+#if GMAGICK_LIB_MASK >= 1003001
 	GMAGICK_REGISTER_CONST_LONG("CHANNEL_GRAY", GrayChannel);
 #endif
 	GMAGICK_REGISTER_CONST_LONG("CHANNEL_CYAN", CyanChannel);
@@ -284,21 +282,21 @@ void php_gmagick_initialize_constants()
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_SRGB", sRGBColorspace);
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_HSL", HSLColorspace);
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_HWB", HWBColorspace);
-#if defined(Rec601LumaColorspace)
+#if GMAGICK_LIB_MASK >= 1002001
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_REC601LUMA", Rec601LumaColorspace);
 #endif
-#if defined(Rec709LumaColorspace)
+#if GMAGICK_LIB_MASK >= 1002001
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_REC709LUMA", Rec709LumaColorspace);
 #endif
 
 
-#if defined(CineonLogRGBColorspace)
+#if GMAGICK_LIB_MASK >= 1002001
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_CINEONLOGRGB", CineonLogRGBColorspace);
 #endif
-#if defined(Rec601YCbCrColorspace)
+#if GMAGICK_LIB_MASK >= 1002001
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_REC601YCBCR", Rec601YCbCrColorspace);
 #endif
-#if defined(Rec709YCbCrColorspace)
+#if GMAGICK_LIB_MASK >= 1002001
 	GMAGICK_REGISTER_CONST_LONG("COLORSPACE_REC709YCBCR", Rec709YCbCrColorspace);
 #endif
 
@@ -363,16 +361,16 @@ void php_gmagick_initialize_constants()
 	GMAGICK_REGISTER_CONST_LONG("RESOURCETYPE_MAP", MapResource);
 	GMAGICK_REGISTER_CONST_LONG("RESOURCETYPE_MEMORY", MemoryResource);
 
-#if defined(PixelsResource)
+#if GMAGICK_LIB_MASK >= 1002001
 	GMAGICK_REGISTER_CONST_LONG("RESOURCETYPE_PIXELS", PixelsResource);
 #endif
-#if defined(ThreadsResource)
+#if GMAGICK_LIB_MASK >= 1003008
 	GMAGICK_REGISTER_CONST_LONG("RESOURCETYPE_THREADS", ThreadsResource);
 #endif
-#if defined(WidthResource)
+#if GMAGICK_LIB_MASK >= 1003021
 	GMAGICK_REGISTER_CONST_LONG("RESOURCETYPE_WIDTH", WidthResource);
 #endif
-#if defined(HeightResource)
+#if GMAGICK_LIB_MASK >= 1003021
 	GMAGICK_REGISTER_CONST_LONG("RESOURCETYPE_HEIGHT", HeightResource);
 #endif
 
@@ -380,7 +378,7 @@ void php_gmagick_initialize_constants()
 	GMAGICK_REGISTER_CONST_LONG("DISPOSE_NONE", NoneDispose);
 	GMAGICK_REGISTER_CONST_LONG("DISPOSE_BACKGROUND", BackgroundDispose);
 	GMAGICK_REGISTER_CONST_LONG("DISPOSE_PREVIOUS", PreviousDispose);
-#if defined(UndefinedOrientation) && defined(LeftBottomOrientation)
+#if GMAGICK_LIB_MASK >= 1002001
 	GMAGICK_REGISTER_CONST_LONG("ORIENTATION_UNDEFINED", UndefinedOrientation);
 	GMAGICK_REGISTER_CONST_LONG("ORIENTATION_TOPLEFT", TopLeftOrientation);
 	GMAGICK_REGISTER_CONST_LONG("ORIENTATION_TOPRIGHT", TopRightOrientation);
@@ -398,7 +396,7 @@ void php_gmagick_initialize_constants()
 	//Avoid overflowing on 32 bit systess
 	GMAGICK_REGISTER_CONST_LONG("QUANTUM", 0xffffffff);
 #else
-	GMAGICK_REGISTER_CONST_LONG("QUANTUM", ((2 << QuantumDepth) - 1));
+	GMAGICK_REGISTER_CONST_LONG("QUANTUM", ((1 << QuantumDepth) - 1));
 #endif
 #endif
 

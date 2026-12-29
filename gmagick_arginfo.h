@@ -1,5 +1,5 @@
 /* This is a generated file, edit the .stub.php file instead.
- * Stub hash: acb0515dcece6de92a056f9d795e0f168fd9c6da */
+ * Stub hash: 2c523be32c40aa4aa3eb3fb71c91c4c596805bb8 */
 
 ZEND_BEGIN_ARG_INFO_EX(arginfo_class_Gmagick___construct, 0, 0, 0)
 	ZEND_ARG_TYPE_INFO_WITH_DEFAULT_VALUE(0, filename, IS_STRING, 1, "null")
@@ -26,7 +26,7 @@ ZEND_END_ARG_INFO()
 
 #define arginfo_class_Gmagick_write arginfo_class_Gmagick_writeimage
 
-ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_Gmagick_writeimagefile, 0, 1, Gmagick, 0)
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_writeimagefile, 0, 1, _IS_BOOL, 0)
 	ZEND_ARG_INFO(0, filehandle)
 	ZEND_ARG_TYPE_INFO_WITH_DEFAULT_VALUE(0, format, IS_STRING, 1, "null")
 ZEND_END_ARG_INFO()
@@ -128,7 +128,7 @@ ZEND_END_ARG_INFO()
 
 ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_thresholdimage, 0, 1, _IS_BOOL, 0)
 	ZEND_ARG_TYPE_INFO(0, threshold, IS_DOUBLE, 0)
-	ZEND_ARG_TYPE_INFO_WITH_DEFAULT_VALUE(0, channel, IS_LONG, 0, "CHANNEL_DEFAULT")
+	ZEND_ARG_TYPE_INFO_WITH_DEFAULT_VALUE(0, channel, IS_LONG, 0, "Gmagick::CHANNEL_DEFAULT")
 ZEND_END_ARG_INFO()
 
 #define arginfo_class_Gmagick_charcoalimage arginfo_class_Gmagick_blurimage
@@ -279,9 +279,9 @@ ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_Gmagick_setinterlacescheme,
 	ZEND_ARG_TYPE_INFO(0, interlace_scheme, IS_LONG, 0)
 ZEND_END_ARG_INFO()
 
-#define arginfo_class_Gmagick_hasnextimage arginfo_class_Gmagick_clear
+#define arginfo_class_Gmagick_hasnextimage arginfo_class_Gmagick_destroy
 
-#define arginfo_class_Gmagick_haspreviousimage arginfo_class_Gmagick_clear
+#define arginfo_class_Gmagick_haspreviousimage arginfo_class_Gmagick_destroy
 
 #define arginfo_class_Gmagick_implodeimage arginfo_class_Gmagick_edgeimage
 
@@ -599,7 +599,7 @@ ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_getimageboundingbo
 	ZEND_ARG_TYPE_INFO(0, fuzz, IS_DOUBLE, 0)
 ZEND_END_ARG_INFO()
 
-ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_getimageattribute, 0, 1, IS_STRING, 0)
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_MASK_EX(arginfo_class_Gmagick_getimageattribute, 0, 1, MAY_BE_STRING|MAY_BE_FALSE)
 	ZEND_ARG_TYPE_INFO(0, key, IS_STRING, 0)
 ZEND_END_ARG_INFO()
 
@@ -730,13 +730,10 @@ ZEND_END_ARG_INFO()
 
 ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_negateimage, 0, 1, _IS_BOOL, 0)
 	ZEND_ARG_TYPE_INFO(0, gray, _IS_BOOL, 0)
-	ZEND_ARG_TYPE_INFO_WITH_DEFAULT_VALUE(0, channel, IS_LONG, 0, "CHANNEL_DEFAULT")
+	ZEND_ARG_TYPE_INFO_WITH_DEFAULT_VALUE(0, channel, IS_LONG, 0, "Gmagick::CHANNEL_DEFAULT")
 ZEND_END_ARG_INFO()
 
-ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_sharpenimage, 0, 2, _IS_BOOL, 0)
-	ZEND_ARG_TYPE_INFO(0, radius, IS_DOUBLE, 0)
-	ZEND_ARG_TYPE_INFO(0, sigma, IS_DOUBLE, 0)
-ZEND_END_ARG_INFO()
+#define arginfo_class_Gmagick_sharpenimage arginfo_class_Gmagick_blurimage
 
 ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_Gmagick_textureimage, 0, 1, Gmagick, 0)
 	ZEND_ARG_OBJ_INFO(0, texture_wand, Gmagick, 0)
@@ -755,18 +752,16 @@ ZEND_END_ARG_INFO()
 
 #define arginfo_class_Gmagick_appendimages arginfo_class_Gmagick_clear
 
-ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_Gmagick_unsharpmaskimage, 0, 4, Gmagick, 0)
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_unsharpmaskimage, 0, 4, _IS_BOOL, 0)
 	ZEND_ARG_TYPE_INFO(0, radius, IS_DOUBLE, 0)
 	ZEND_ARG_TYPE_INFO(0, sigma, IS_DOUBLE, 0)
 	ZEND_ARG_TYPE_INFO(0, amount, IS_DOUBLE, 0)
 	ZEND_ARG_TYPE_INFO(0, threshold, IS_DOUBLE, 0)
 ZEND_END_ARG_INFO()
 
-ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_setresolution, 0, 4, _IS_BOOL, 0)
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_setresolution, 0, 2, _IS_BOOL, 0)
 	ZEND_ARG_TYPE_INFO(0, x_resolution, IS_DOUBLE, 0)
 	ZEND_ARG_TYPE_INFO(0, y_resolution, IS_DOUBLE, 0)
-	ZEND_ARG_TYPE_INFO(0, amount, IS_DOUBLE, 0)
-	ZEND_ARG_TYPE_INFO(0, threshold, IS_DOUBLE, 0)
 ZEND_END_ARG_INFO()
 
 ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_class_Gmagick_adaptivethresholdimage, 0, 3, _IS_BOOL, 0)
@@ -1044,9 +1039,7 @@ ZEND_END_ARG_INFO()
 
 #define arginfo_class_GmagickDraw_getfillrule arginfo_class_Gmagick_getimagecolors
 
-ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_GmagickDraw_setfillrule, 0, 1, GmagickDraw, 0)
-	ZEND_ARG_TYPE_INFO(0, fill_rule, IS_STRING, 0)
-ZEND_END_ARG_INFO()
+#define arginfo_class_GmagickDraw_setfillrule arginfo_class_GmagickDraw_setcliprule
 
 #define arginfo_class_GmagickDraw_getfontstretch arginfo_class_Gmagick_getimagecolors
 
@@ -1161,7 +1154,12 @@ ZEND_END_ARG_INFO()
 
 #define arginfo_class_GmagickDraw_translate arginfo_class_GmagickDraw_point
 
-#define arginfo_class_GmagickDraw_setviewbox arginfo_class_GmagickDraw_rectangle
+ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_GmagickDraw_setviewbox, 0, 4, GmagickDraw, 0)
+	ZEND_ARG_TYPE_INFO(0, x1, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, y1, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, x2, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, y2, IS_LONG, 0)
+ZEND_END_ARG_INFO()
 
 #define arginfo_class_GmagickDraw_popGraphicContext arginfo_class_GmagickDraw_pathclose
 

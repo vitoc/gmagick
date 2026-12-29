@@ -279,6 +279,10 @@ PHP_MINIT_FUNCTION(gmagick)
 	php_gmagickpixel_exception_class_entry = zend_register_internal_class_ex(&ce, zend_exception_get_default());
 	php_gmagickpixel_exception_class_entry->ce_flags |= ZEND_ACC_FINAL;
 
+	INIT_CLASS_ENTRY(ce, "GmagickDrawException", NULL);
+	php_gmagickdraw_exception_class_entry = zend_register_internal_class_ex(&ce, zend_exception_get_default());
+	php_gmagickdraw_exception_class_entry->ce_flags |= ZEND_ACC_FINAL;
+
 	/* Class entry */
 	INIT_CLASS_ENTRY(ce, "Gmagick", class_Gmagick_methods);
 	php_gmagick_sc_entry = zend_register_internal_class(&ce);

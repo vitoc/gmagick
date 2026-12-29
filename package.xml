@@ -195,6 +195,8 @@ Works with PHP 8 but some fixes still required.
                 <file role="test" name="gmagick-127_contrastImage_basic.phpt"/>
                 <file role="test" name="gmagick-128_staticMethods.phpt"/>
                 <file role="test" name="gmagick-129_gettersAndSetters.phpt"/>
+                <file role="test" name="gmagick-131-versionDependentConstants.phpt"/>
+                <file role="test" name="gmagick-132-quantum.phpt"/>
 				<file role="test" name="gmagickdraw-001-setstrokecolor_setstrokewidth.phpt"/>
 				<file role="test" name="gmagickdraw-002-ellipse.phpt"/>
 				<file role="test" name="gmagickdraw-003-annotate.phpt"/>
@@ -242,6 +244,7 @@ Works with PHP 8 but some fixes still required.
                 <file role="test" name="gmagickdraw_043_setViewBox_basic.phpt"/>
                 <file role="test" name="gmagickdraw_044_setTextUnderColor_basic.phpt"/>
                 <file role="test" name="gmagickdraw_045_setFontFamily_basic.phpt"/>
+                <file role="test" name="gmagickdraw_046_exception.phpt"/>
 				<file role="test" name="gmagickpixel-001-setcolor_getcolor.phpt"/>
 				<file role="test" name="gmagickpixel-002-setcolorvalue_getcolorvalue.phpt"/>
 				<file role="test" name="gmagickpixel-003-getcolorcount.phpt"/>
