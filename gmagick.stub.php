@@ -249,7 +249,7 @@ class Gmagick {
 	public function cloneimage(): Gmagick {}
 	public function appendimages(): Gmagick {}
 	public function unsharpmaskimage(float $radius, float $sigma, float $amount, float $threshold): bool {}
-	public function setresolution(float $x_resolution, float $y_resolution, float $amount, float $threshold): bool {}
+	public function setresolution(float $x_resolution, float $y_resolution): bool {}
 	public function adaptivethresholdimage(int $width, int $height, int $offset): bool {}
 	public function affinetransformimage(GmagickDraw $drawing_wand): bool {}
 	public function averageimages(): Gmagick {}
