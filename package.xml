@@ -196,6 +196,7 @@ Works with PHP 8 but some fixes still required.
                 <file role="test" name="gmagick-128_staticMethods.phpt"/>
                 <file role="test" name="gmagick-129_gettersAndSetters.phpt"/>
                 <file role="test" name="gmagick-131-versionDependentConstants.phpt"/>
+                <file role="test" name="gmagick-132-quantum.phpt"/>
 				<file role="test" name="gmagickdraw-001-setstrokecolor_setstrokewidth.phpt"/>
 				<file role="test" name="gmagickdraw-002-ellipse.phpt"/>
 				<file role="test" name="gmagickdraw-003-annotate.phpt"/>

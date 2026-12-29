@@ -396,7 +396,7 @@ void php_gmagick_initialize_constants()
 	//Avoid overflowing on 32 bit systess
 	GMAGICK_REGISTER_CONST_LONG("QUANTUM", 0xffffffff);
 #else
-	GMAGICK_REGISTER_CONST_LONG("QUANTUM", ((2 << QuantumDepth) - 1));
+	GMAGICK_REGISTER_CONST_LONG("QUANTUM", ((1 << QuantumDepth) - 1));
 #endif
 #endif
 
