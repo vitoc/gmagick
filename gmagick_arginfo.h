@@ -1,5 +1,5 @@
 /* This is a generated file, edit the .stub.php file instead.
- * Stub hash: dbcaeaf274b4900d2aa6d7e74375b89070cd774b */
+ * Stub hash: 2c523be32c40aa4aa3eb3fb71c91c4c596805bb8 */
 
 ZEND_BEGIN_ARG_INFO_EX(arginfo_class_Gmagick___construct, 0, 0, 0)
 	ZEND_ARG_TYPE_INFO_WITH_DEFAULT_VALUE(0, filename, IS_STRING, 1, "null")
@@ -1039,9 +1039,7 @@ ZEND_END_ARG_INFO()
 
 #define arginfo_class_GmagickDraw_getfillrule arginfo_class_Gmagick_getimagecolors
 
-ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_GmagickDraw_setfillrule, 0, 1, GmagickDraw, 0)
-	ZEND_ARG_TYPE_INFO(0, fill_rule, IS_STRING, 0)
-ZEND_END_ARG_INFO()
+#define arginfo_class_GmagickDraw_setfillrule arginfo_class_GmagickDraw_setcliprule
 
 #define arginfo_class_GmagickDraw_getfontstretch arginfo_class_Gmagick_getimagecolors
 
@@ -1156,7 +1154,12 @@ ZEND_END_ARG_INFO()
 
 #define arginfo_class_GmagickDraw_translate arginfo_class_GmagickDraw_point
 
-#define arginfo_class_GmagickDraw_setviewbox arginfo_class_GmagickDraw_rectangle
+ZEND_BEGIN_ARG_WITH_RETURN_OBJ_INFO_EX(arginfo_class_GmagickDraw_setviewbox, 0, 4, GmagickDraw, 0)
+	ZEND_ARG_TYPE_INFO(0, x1, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, y1, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, x2, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, y2, IS_LONG, 0)
+ZEND_END_ARG_INFO()
 
 #define arginfo_class_GmagickDraw_popGraphicContext arginfo_class_GmagickDraw_pathclose
 

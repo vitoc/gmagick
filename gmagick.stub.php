@@ -332,7 +332,7 @@ class GmagickDraw {
 	public function comment(string $comment): GmagickDraw {}
 	public function setfillpatternurl(string $fill_url): GmagickDraw {}
 	public function getfillrule(): int {}
-	public function setfillrule(string $fill_rule): GmagickDraw {}
+	public function setfillrule(int $fill_rule): GmagickDraw {}
 	public function getfontstretch(): int {}
 	public function setfontstretch(int $font_stretch): bool {}
 	public function pathclose(): GmagickDraw {}
@@ -370,7 +370,7 @@ class GmagickDraw {
 	public function gettextundercolor(): GmagickPixel {}
 	public function settextundercolor(GmagickPixel|string $color): GmagickDraw {}
 	public function translate(float $x, float $y): GmagickDraw {}
-	public function setviewbox(float $x1, float $y1, float $x2, float $y2): GmagickDraw {}
+	public function setviewbox(int $x1, int $y1, int $x2, int $y2): GmagickDraw {}
 	public function popGraphicContext(): GmagickDraw {}
 	public function pushGraphicContext(): GmagickDraw {}
 }
