@@ -243,6 +243,7 @@ Works with PHP 8 but some fixes still required.
                 <file role="test" name="gmagickdraw_043_setViewBox_basic.phpt"/>
                 <file role="test" name="gmagickdraw_044_setTextUnderColor_basic.phpt"/>
                 <file role="test" name="gmagickdraw_045_setFontFamily_basic.phpt"/>
+                <file role="test" name="gmagickdraw_046_exception.phpt"/>
 				<file role="test" name="gmagickpixel-001-setcolor_getcolor.phpt"/>
 				<file role="test" name="gmagickpixel-002-setcolorvalue_getcolorvalue.phpt"/>
 				<file role="test" name="gmagickpixel-003-getcolorcount.phpt"/>
